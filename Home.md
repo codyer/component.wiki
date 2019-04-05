@@ -3,3 +3,4 @@ Welcome to the component wiki!
 1. data Binding
 2. mvvm
 3. live event bus
+4. bind Banner
